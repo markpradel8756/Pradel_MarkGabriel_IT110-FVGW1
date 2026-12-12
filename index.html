@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JSON-driven personal portfolio website.">
+  <title>Personal Portfolio</title>
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Skip link for keyboard navigation -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top header and navigation bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a id="nav-brand" class="brand" href="#home">Portfolio</a>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile menu button -->
+      <div class="header-actions">
+        <button
+          id="menu-toggle"
+          class="btn-icon menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main page content populated by JavaScript -->
+  <main id="main-content">
+    <!-- Loading state shown while fetching JSON -->
+    <section id="loading-state" class="container status-panel" role="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      <p>Loading portfolio data...</p>
+    </section>
+
+    <!-- Error state shown if JSON fails to load -->
+    <section id="error-state" class="container status-panel status-panel--error" role="alert" hidden>
+      <h2>Unable to Load Portfolio</h2>
+      <p id="error-message">Something went wrong while retrieving the portfolio data.</p>
+      <button id="retry-btn" class="btn btn-primary" type="button">Try Again</button>
+    </section>
+
+    <!-- Home hero section -->
+    <section id="home" class="hero-section" aria-labelledby="hero-name" hidden>
+      <div id="hero-container" class="container hero-grid"></div>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="content-section section-alt" aria-labelledby="about-heading" hidden>
+      <div class="container">
+        <h2 id="about-heading" class="section-title">About Me</h2>
+        <div id="about-container" class="about-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills section -->
+    <section id="skills" class="content-section" aria-labelledby="skills-heading" hidden>
+      <div class="container">
+        <h2 id="skills-heading" class="section-title">Skills</h2>
+        <div id="skills-container" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Projects section with category filter -->
+    <section id="projects" class="content-section section-alt" aria-labelledby="projects-heading" hidden>
+      <div class="container">
+        <div class="section-header">
+          <h2 id="projects-heading" class="section-title">Projects</h2>
+          <p id="project-count" class="section-meta" aria-live="polite"></p>
+        </div>
+        <div id="project-filters" class="filter-bar" role="group" aria-label="Filter projects by category"></div>
+        <div id="projects-container" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Education section -->
+    <section id="education" class="content-section" aria-labelledby="education-heading" hidden>
+      <div class="container">
+        <h2 id="education-heading" class="section-title">Education</h2>
+        <div id="education-container" class="education-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="content-section section-alt" aria-labelledby="contact-heading" hidden>
+      <div class="container">
+        <h2 id="contact-heading" class="section-title">Contact</h2>
+        <div id="contact-container" class="contact-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Page footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-text"></p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button
+    id="back-to-top"
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    hidden
+  >
+    Top
+  </button>
+
+  <!-- Main JavaScript file -->
+  <script src="js/script.js"></script>
+</body>
+</html>
