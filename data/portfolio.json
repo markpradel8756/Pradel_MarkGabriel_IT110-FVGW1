@@ -1,0 +1,135 @@
+{
+  "personalInfo": {
+    "fullName": "Mark Gabriel Pradel",
+    "title": "BSIT Student & Aspiring Web Developer",
+    "tagline": "Building clean, responsive, and data-driven web interfaces using core web technologies.",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Profile photo of Mark Gabriel Pradel",
+    "ctaText": "Explore Projects",
+    "ctaLink": "#projects",
+    "email": "markgabrielpradel@gmail.com",
+    "location": "Bayugan City, Philippines",
+    "about": {
+      "introduction": "Hi, I am Mark Gabriel Pradel, a third-year Bachelor of Science in Information Technology student at Caraga State University - Main Campus who enjoys turning structured data into clear, accessible websites.",
+      "background": "I started exploring web development during senior high school under the TVL ICT strand at ADSCO, Inc., and have since focused on writing semantic HTML, responsive CSS layouts, backend fundamentals, and maintainable vanilla JavaScript.",
+      "interests": [
+        "Frontend Web Architecture",
+        "Backend & Database Systems",
+        "Prompt Engineering",
+        "Accessible UI Design"
+      ],
+      "goals": "My goal is to become a dependable full-stack web developer who combines solid core web fundamentals with modern AI-assisted workflows to build practical, user-friendly software."
+    },
+    "footer": {
+      "siteIdentity": "Mark Gabriel Pradel",
+      "copyright": "All rights reserved."
+    }
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/markpradel8756",
+      "handle": "@markpradel8756"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mark-gabriel-pradel-687a8138b/",
+      "handle": "Mark Gabriel Pradel"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/markgabriel.pradel.9",
+      "handle": "markgabriel.pradel.9"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Web Developer",
+      "items": [
+        "HTML5, CSS3 & Responsive Design",
+        "JavaScript (ES6+ & DOM)",
+        "PHP, MySQL & JSON Data Handling"
+      ]
+    },
+    {
+      "category": "Mobile App Developer",
+      "items": [
+        "Mobile UI & Layout Design",
+        "Android & Cross-Platform Basics",
+        "Local Storage & API Integration"
+      ]
+    },
+    {
+      "category": "Prompt Engineering",
+      "items": [
+        "Structured Prompt Design",
+        "Iterative Context Refinement",
+        "AI-Assisted Debugging & Prototyping"
+      ]
+    },
+    {
+      "category": "Tools & Workflow",
+      "items": [
+        "Git & GitHub Pages",
+        "Visual Studio Code",
+        "Browser DevTools"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University - Main Campus",
+      "program": "Bachelor of Science in Information Technology (BSIT)",
+      "dates": "2024 - Present",
+      "logo": "images/csu-logo.png",
+      "logoAlt": "Caraga State University logo",
+      "description": "Coursework covers web systems and technologies, data structures, database management systems, and software engineering fundamentals."
+    },
+    {
+      "institution": "ADSCO, Inc.",
+      "program": "Senior High School - TVL ICT Strand",
+      "dates": "2022 - 2024",
+      "logo": "images/adsco-logo.png",
+      "logoAlt": "ADSCO, Inc. logo",
+      "description": "Completed foundational training in programming logic, web page design, and computer systems servicing."
+    }
+  ],
+  "projects": [
+    {
+      "title": "CampusCart",
+      "category": "Web Development",
+      "description": "An exclusive online marketplace web application built for Caraga State University (CSU) students to buy, sell, and discover textbooks, gadgets, and essentials with convenient on-campus pickup.",
+      "image": "images/project1.jpg",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "link": "https://github.com/markpradel8756/campuscart"
+    },
+    {
+      "title": "Finora - Prompt Engineering Blueprint",
+      "category": "Prompt Engineering",
+      "description": "A structured full-stack prompt engineering specification for Finora, a personal finance management platform covering project architecture, brand identity, expense tracking, budgeting, and goal workflows.",
+      "image": "images/project2.jpg",
+      "technologies": [
+        "Prompt Engineering",
+        "System Design",
+        "AI Workflows"
+      ],
+      "link": ""
+    },
+    {
+      "title": "TindaTap",
+      "category": "Mobile App Development",
+      "description": "An offline mobile POS system designed for small businesses like sari-sari stores, featuring quick sales recording, inventory tracking, 7-day sales reports, App PIN security, and local data backup.",
+      "image": "images/project3.jpg",
+      "technologies": [
+        "Mobile App",
+        "Offline Storage",
+        "POS System"
+      ],
+      "link": "https://github.com/markpradel8756/TindaTap_Offline_Mobile_POS_System"
+    }
+  ]
+}
