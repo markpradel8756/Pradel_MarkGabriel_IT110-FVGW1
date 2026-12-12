@@ -1,5 +1,6 @@
-/* Dark theme colors and layout variables */
+/* Theme colors and layout variables (dark mode default) */
 :root {
+  color-scheme: dark;
   --color-bg: #0f172a;
   --color-surface: #1e293b;
   --color-surface-alt: #162033;
@@ -21,6 +22,27 @@
   --radius-lg: 18px;
   --max-width: 1080px;
   --header-height: 68px;
+}
+
+/* Light theme overrides */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f1f5f9;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-border: #cbd5e1;
+  --color-accent: #0f766e;
+  --color-accent-hover: #0d9488;
+  --color-accent-contrast: #ffffff;
+  --color-accent-soft: #ccfbf1;
+  --color-accent-soft-text: #115e59;
+  --color-error-bg: #fef2f2;
+  --color-error-border: #dc2626;
+  --color-error-text: #991b1b;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.12);
 }
 
 /* Base reset and typography */
@@ -149,7 +171,7 @@ a:hover {
 }
 
 .header-actions {
-  display: none;
+  display: inline-flex;
   align-items: center;
   gap: 0.5rem;
 }
@@ -208,6 +230,33 @@ a:hover {
 .btn-icon:hover {
   border-color: var(--color-accent);
   color: var(--color-accent);
+}
+
+.theme-toggle {
+  width: 2.35rem;
+  height: 2.35rem;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  display: block;
+}
+
+.theme-icon--moon {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-icon--sun {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-icon--moon {
+  display: block;
 }
 
 .menu-toggle {

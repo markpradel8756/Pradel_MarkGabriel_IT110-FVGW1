@@ -27,6 +27,7 @@ A static, responsive personal portfolio website built for IT 110 using pure HTML
 2. **Active Navigation Highlighting** – Highlights the current section link in the navigation bar as you scroll through the page.
 3. **Dynamic Project Category Filter** – Generates filter buttons (`All`, `Web Development`, `Prompt Engineering`, `Mobile App Development`) from `data/portfolio.json` and filters project cards in real time.
 4. **Back-to-Top Button** – Appears after scrolling down and smoothly returns the viewport to the top of the page.
+5. **Dark / Light Theme Toggle** – Icon-based sun/moon switch in the header that toggles between dark and light themes and saves the user's preference in `localStorage`.
 
 ## Folder Structure
 

@@ -1,5 +1,6 @@
-// Path to the portfolio JSON file
+// Path to the portfolio JSON file and theme storage key
 const DATA_PATH = "data/portfolio.json";
+const THEME_STORAGE_KEY = "portfolio-theme";
 
 // Store loaded projects and the selected category filter
 let allProjects = [];
@@ -10,6 +11,7 @@ const elements = {
   navBrand: document.getElementById("nav-brand"),
   primaryNav: document.getElementById("primary-nav"),
   navLinks: document.querySelectorAll("#primary-nav .nav-link"),
+  themeToggle: document.getElementById("theme-toggle"),
   menuToggle: document.getElementById("menu-toggle"),
   loadingState: document.getElementById("loading-state"),
   errorState: document.getElementById("error-state"),
@@ -423,10 +425,52 @@ function initBackToTop() {
   });
 }
 
+// Feature 5 dark and light theme toggle with localStorage persistence
+function initThemeToggle() {
+  if (!elements.themeToggle) {
+    return;
+  }
+
+  const getSavedTheme = () => {
+    try {
+      const saved = localStorage.getItem(THEME_STORAGE_KEY);
+      if (saved === "light" || saved === "dark") {
+        return saved;
+      }
+    } catch {
+      // Ignore storage errors in restricted browsing contexts
+    }
+    return "dark";
+  };
+
+  const applyTheme = (theme) => {
+    const isLight = theme === "light";
+    document.documentElement.dataset.theme = theme;
+    const label = isLight ? "Switch to dark mode" : "Switch to light mode";
+    elements.themeToggle.setAttribute("aria-label", label);
+    elements.themeToggle.setAttribute("title", label);
+    elements.themeToggle.setAttribute("aria-pressed", String(isLight));
+  };
+
+  let currentTheme = getSavedTheme();
+  applyTheme(currentTheme);
+
+  elements.themeToggle.addEventListener("click", () => {
+    currentTheme = currentTheme === "light" ? "dark" : "light";
+    applyTheme(currentTheme);
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, currentTheme);
+    } catch {
+      // Ignore storage errors in restricted browsing contexts
+    }
+  });
+}
+
 // Retry loading data when retry button is clicked
 elements.retryBtn.addEventListener("click", loadPortfolioData);
 
 // Start interactive features and load portfolio data
+initThemeToggle();
 initMobileMenu();
 initActiveNavigation();
 initBackToTop();
